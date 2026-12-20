@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="b" x2="1" y2="1"><stop stop-color="#59574f"/><stop offset="1" stop-color="#272723"/></linearGradient>
+    <pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="7" cy="6" r=".8" fill="#fff" opacity=".16"/></pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#b)"/>
+  <g fill="none" stroke="#d7ccbc">
+    <ellipse cx="399" cy="500" rx="98" ry="254" stroke-width="3" transform="rotate(-27 399 500)"/>
+    <ellipse cx="399" cy="500" rx="98" ry="254" stroke-width="3" transform="rotate(27 399 500)"/>
+    <ellipse cx="399" cy="500" rx="98" ry="254" stroke-width="2" transform="rotate(90 399 500)"/>
+    <circle cx="399" cy="500" r="60" stroke-width="4"/>
+    <path d="M399 193v614M92 500h614" stroke-width="1" opacity=".55"/>
+  </g>
+  <circle cx="399" cy="500" r="12" fill="#e8895d"/>
+  <circle cx="400" cy="245" r="6" fill="#d7ccbc"/><circle cx="620" cy="500" r="6" fill="#d7ccbc"/>
+  <rect width="800" height="1000" fill="url(#p)"/>
+</svg>
