@@ -5,8 +5,8 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 
 ## Visual system
 
-- Display type uses self-hosted **Dead Secretary** for tall, distressed
-  headlines, navigation, and display accents. Body copy and form fields use
+- Display type uses self-hosted **Guns With Rosez** for graffiti-brush
+  headlines and display accents. Navigation, body copy, and form fields use
   **Barlow** for readability.
 - The page background is a layered urban wall: brick/plaster photography,
   cracked concrete texture, and a few large intentional paint splatters.
@@ -16,8 +16,9 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 Barlow, Road Rage, Sedgwick Ave Display, and Rubik Spray Paint are licensed
 under the SIL Open Font License. Acidic is © 1995, 96 Surface Design Group/SDG.
 Dead Secretary is © Andrew Hart / Dirt2.com and the free file is personal-use
-only; commercial use and web embedding need a SickCapital license. Confirm
-rights before launch.
+only; commercial use and web embedding need a SickCapital license. Guns With
+Rosez is © Faptype / Ferry Ardana Putra, 2024, and the uploaded file is marked
+personal use only. Confirm rights before launch.
 
 ## Before launch
 

@@ -1,4 +1,11 @@
 @font-face {
+  font-family: "Guns With Rosez";
+  src: url("assets/fonts/guns-with-rosez.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
   font-family: "Dead Secretary";
   src: url("assets/fonts/dead-secretary.ttf") format("truetype");
   font-weight: 400;
@@ -71,9 +78,9 @@
   --accent: #e8895d;
   --accent-hot: #f0a27a;
   --serif: "Barlow", Arial, sans-serif;
-  --display: "Dead Secretary", "Acidic", sans-serif;
-  --tag: "Dead Secretary", "Acidic", sans-serif;
-  --spray: "Rubik Spray Paint", "Dead Secretary", sans-serif;
+  --display: "Guns With Rosez", "Dead Secretary", sans-serif;
+  --tag: "Guns With Rosez", "Dead Secretary", sans-serif;
+  --spray: "Rubik Spray Paint", "Guns With Rosez", sans-serif;
   --sans: "Barlow", Arial, sans-serif;
 }
 
@@ -148,9 +155,10 @@ button, input, textarea { font: inherit; }
   align-items: center;
   gap: 34px;
   color: #efeae0;
-  font-family: var(--display);
-  font-size: 24px;
-  letter-spacing: .02em;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .04em;
 }
 .primary-nav a, .footer-links a, .text-link { transition: color .2s ease; }
 .primary-nav a:hover, .footer-links a:hover, .text-link:hover { color: var(--accent); }
@@ -183,7 +191,7 @@ h1, h2, h3 {
   font-weight: 400;
   letter-spacing: .015em;
   line-height: .9;
-  transform: scaleY(1.04);
+  transform: none;
   transform-origin: left center;
   filter: url(#dry-brush);
   text-shadow: 0 2px 0 rgba(0,0,0,.45), 2px 3px 0 rgba(232,137,93,.18);
@@ -345,7 +353,7 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
 .photo-two { background-image: linear-gradient(0deg, rgba(17,17,15,.18), transparent), url("assets/work-blackwork.svg"); transform: rotate(.8deg); }
 .photo-three { background-image: linear-gradient(0deg, rgba(17,17,15,.18), transparent), url("assets/work-orbit.svg"); transform: rotate(-.4deg); }
 .work-meta { display: flex; justify-content: space-between; gap: 8px; padding-top: 14px; color: #d0cbc0; font-size: 11px; letter-spacing: .12em; }
-.work-meta span:last-child { color: var(--paper); font-family: var(--tag); font-size: 22px; letter-spacing: 0; }
+.work-meta span:last-child { color: var(--paper); font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0; }
 .gallery-note { margin: 26px 0 0; color: #c8c3b8; font-size: 12px; }
 
 .manifesto {
@@ -375,7 +383,7 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
 .manifesto-copy h2 { margin-bottom: 25px; font-size: clamp(40px, 4.8vw, 64px); }
 .manifesto-copy > p:not(.eyebrow) { max-width: 440px; margin-bottom: 25px; color: #e4dfd4; font-size: 15px; line-height: 1.85; }
 .manifesto-detail { display: flex; flex-direction: column; gap: 8px; color: var(--accent); font-size: 11px; letter-spacing: .12em; }
-.manifesto-detail p { margin: 0 0 20px; color: #f0ebe2; font-family: var(--tag); font-size: 18px; letter-spacing: 0; line-height: 1.35; }
+.manifesto-detail p { margin: 0 0 20px; color: #f0ebe2; font-family: var(--sans); font-size: 15px; font-weight: 600; letter-spacing: 0; line-height: 1.35; }
 .manifesto-detail span:not(:first-child) { margin-top: 7px; }
 
 .process { padding-top: 110px; padding-bottom: 120px; }
@@ -462,7 +470,7 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
 .booking-intro > p:not(.eyebrow) { max-width: 360px; color: #e4dfd4; font-size: 15px; line-height: 1.85; }
 .contact-details { margin-top: 40px; padding-top: 18px; border-top: 1px dashed var(--line); }
 .contact-details span { color: var(--accent); font-size: 11px; letter-spacing: .17em; }
-.contact-details p { margin: 7px 0 17px; color: #f0ebe2; font-family: var(--tag); font-size: 20px; }
+.contact-details p { margin: 7px 0 17px; color: #f0ebe2; font-family: var(--sans); font-size: 16px; font-weight: 600; }
 .contact-details a:hover { color: var(--accent); }
 .booking-form {
   display: flex;
@@ -508,8 +516,8 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
 }
 .footer-wordmark { justify-self: start; }
 .footer-wordmark .wordmark-logo { width: 92px; height: 92px; }
-.site-footer > p { margin: 0; color: #ddd8cc; font-family: var(--tag); font-size: 18px; }
-.footer-links { display: flex; gap: 18px; color: #efeae0; font-family: var(--display); font-size: 20px; }
+.site-footer > p { margin: 0; color: #ddd8cc; font-family: var(--sans); font-size: 14px; }
+.footer-links { display: flex; gap: 18px; color: #efeae0; font-family: var(--sans); font-size: 13px; font-weight: 600; }
 .site-footer small { grid-column: 1 / -1; color: #c2bdb2; font-size: 11px; }
 
 @media (min-width: 1500px) {
@@ -534,7 +542,7 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
     background: #0d0c0b;
   }
   .primary-nav.is-open { display: flex; flex-direction: column; }
-  .primary-nav a { padding: 22px 0; border-bottom: 1px solid var(--line); font-size: 22px; }
+  .primary-nav a { padding: 22px 0; border-bottom: 1px solid var(--line); font-size: 18px; }
   .primary-nav .nav-cta { margin-top: 24px; padding: 22px; border: 1px solid var(--line); }
 }
 @media (max-width: 900px) {
@@ -555,13 +563,13 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
   .hero { min-height: auto; padding: 66px 7% 80px; grid-template-columns: 1fr; gap: 40px; }
   .hero-copy { padding: 0; }
   .eyebrow { margin-bottom: 18px; font-size: 11px; }
-  h1 { margin-bottom: 20px; font-size: clamp(52px, 16vw, 72px); }
+  h1 { margin-bottom: 20px; font-size: clamp(42px, 12.5vw, 60px); }
   .hero-intro { max-width: 380px; margin-bottom: 25px; font-size: 15px; }
   .hero-actions { gap: 20px; flex-wrap: wrap; }
   .button { min-height: 46px; gap: 16px; padding: 0 15px; font-size: 12px; }
   .hero-note { margin-top: 31px; font-size: 10px; }
   .hero-art { min-height: 300px; height: 88vw; max-height: 460px; margin: 0 8px 0 10px; }
-  .vertical-label { right: -18px; }
+  .vertical-label { right: 8px; }
   .hero-stamp { bottom: -23px; left: -22px; }
   .scroll-cue { bottom: 25px; left: 7%; }
   .ticker-track { justify-content: flex-start; gap: 22px; font-size: 14px; }
