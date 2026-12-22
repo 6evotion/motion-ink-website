@@ -1,4 +1,11 @@
 @font-face {
+  font-family: "Acidic";
+  src: url("assets/fonts/acidic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
   font-family: "Road Rage";
   src: url("assets/fonts/road-rage.woff2") format("woff2");
   font-weight: 400;
@@ -57,9 +64,9 @@
   --accent: #e8895d;
   --accent-hot: #f0a27a;
   --serif: "Barlow", Arial, sans-serif;
-  --display: "Road Rage", "Sedgwick Ave Display", sans-serif;
-  --tag: "Road Rage", "Sedgwick Ave Display", sans-serif;
-  --spray: "Rubik Spray Paint", "Road Rage", sans-serif;
+  --display: "Acidic", "Road Rage", sans-serif;
+  --tag: "Acidic", "Road Rage", sans-serif;
+  --spray: "Rubik Spray Paint", "Acidic", sans-serif;
   --sans: "Barlow", Arial, sans-serif;
 }
 
@@ -169,7 +176,7 @@ h1, h2, h3 {
   font-weight: 400;
   letter-spacing: .015em;
   line-height: .9;
-  transform: scaleY(1.22);
+  transform: scaleY(1.08);
   transform-origin: left center;
   filter: url(#dry-brush);
   text-shadow: 0 2px 0 rgba(0,0,0,.45), 2px 3px 0 rgba(232,137,93,.18);
@@ -264,9 +271,12 @@ h1 em, h2 em { color: var(--accent); font-style: normal; }
   background: rgba(13,12,11,.88);
   color: var(--paper);
   text-align: center;
-  font-family: var(--tag);
-  font-size: 20px;
-  line-height: .95;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  line-height: 1.15;
   transform: rotate(-12deg);
   box-shadow: 0 0 0 6px rgba(13,12,11,.35);
 }
@@ -410,9 +420,10 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
   background: rgba(13,12,11,.72);
   color: var(--paper);
   text-align: center;
-  font-family: var(--tag);
-  font-size: 13px;
-  letter-spacing: .08em;
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
   line-height: 1.4;
 }
 .live-icon { color: var(--accent); font-size: 22px; }

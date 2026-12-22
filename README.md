@@ -5,15 +5,17 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 
 ## Visual system
 
-- Display type uses self-hosted **Road Rage** for tall, aggressive dry-brush
-  headlines, navigation, and street-tag accents. Body copy and form fields use
+- Display type uses self-hosted **Acidic** for eroded, aggressive street-tag
+  headlines, navigation, and display accents. Body copy and form fields use
   **Barlow** for readability.
 - The page background is a layered urban wall: brick/plaster photography,
   cracked concrete texture, and a few large intentional paint splatters.
 - Local graphic assets live in `assets/`, including the white transparent logo,
   wall textures, splatters, hero art, and section drips.
 
-Fonts are licensed under the SIL Open Font License.
+Barlow, Road Rage, Sedgwick Ave Display, and Rubik Spray Paint are licensed
+under the SIL Open Font License. Acidic is © 1995, 96 Surface Design Group/SDG;
+confirm embedding and commercial rights before launch.
 
 ## Before launch
 
