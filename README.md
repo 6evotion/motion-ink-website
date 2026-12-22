@@ -6,6 +6,7 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 ## Before launch
 
 - Add the artist bio, portfolio images, pricing guidance, and policies.
+- The transparent white logo is used in the header, footer, and browser icon.
 - Replace social and livestream placeholders with the studio's real channels.
 - Get explicit, documented client consent before recording or livestreaming; keep
   private consultations and identifying details off camera.
