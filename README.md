@@ -3,11 +3,26 @@
 A responsive, static website starter for a tattoo studio. It uses plain HTML,
 CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 
+## Visual system
+
+- Display type uses self-hosted **Dead Secretary** for tall, distressed
+  headlines, navigation, and display accents. Body copy and form fields use
+  **Barlow** for readability.
+- The page background is a layered urban wall: brick/plaster photography,
+  cracked concrete texture, and a few large intentional paint splatters.
+- Local graphic assets live in `assets/`, including the white transparent logo,
+  wall textures, splatters, hero art, and section drips.
+
+Barlow, Road Rage, Sedgwick Ave Display, and Rubik Spray Paint are licensed
+under the SIL Open Font License. Acidic is © 1995, 96 Surface Design Group/SDG.
+Dead Secretary is © Andrew Hart / Dirt2.com and the free file is personal-use
+only; commercial use and web embedding need a SickCapital license. Confirm
+rights before launch.
+
 ## Before launch
 
 - Add the artist bio, portfolio images, pricing guidance, and policies.
 - The transparent white logo is used in the header, footer, and browser icon.
-- The urban wall texture and paint splatter are local SVG assets in `assets/`.
 - Replace social and livestream placeholders with the studio's real channels.
 - Get explicit, documented client consent before recording or livestreaming; keep
   private consultations and identifying details off camera.
