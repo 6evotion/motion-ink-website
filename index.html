@@ -11,6 +11,20 @@
     <script src="script.js" defer></script>
   </head>
   <body>
+    <div class="wall-stage" aria-hidden="true">
+      <div class="wall-brick"></div>
+      <div class="wall-plaster"></div>
+      <div class="wall-splatters wall-splatters-a"></div>
+      <div class="wall-splatters wall-splatters-b"></div>
+      <div class="wall-grain"></div>
+      <div class="wall-scrim"></div>
+    </div>
+    <svg class="svg-filters" aria-hidden="true" focusable="false">
+      <filter id="dry-brush" x="-8%" y="-18%" width="116%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="wordmark" href="#top" aria-label="Motion Ink home">
@@ -39,7 +53,7 @@
           </div>
           <div class="hero-note"><span class="status-dot"></span> Booking consultations now <span class="note-divider">/</span> All ideas welcome</div>
         </div>
-        <div class="hero-art" role="img" aria-label="Artist sketching a custom tattoo design">
+        <div class="hero-art" role="img" aria-label="Dry-ink brush slash across a wireframe star, with rust overspray and paint drips">
           <div class="art-image"></div>
           <div class="art-caption"><span>01 / 04</span><span>THE ART OF BECOMING</span></div>
           <div class="vertical-label">CUSTOM WORK · MADE TO LAST</div>
