@@ -5,11 +5,11 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 
 ## Visual system
 
-- Display type uses self-hosted **Rock Salt** for streaky dry-ink headlines and
-  navigation, with **Sedgwick Ave Display** for stamps, ticker, and street-tag
-  accents. Body copy and form fields use **Barlow** for readability.
+- Display type uses self-hosted **Road Rage** for tall, aggressive dry-brush
+  headlines, navigation, and street-tag accents. Body copy and form fields use
+  **Barlow** for readability.
 - The page background is a layered urban wall: brick/plaster photography,
-  cracked concrete texture, paint splatters, drips, and overspray.
+  cracked concrete texture, and a few large intentional paint splatters.
 - Local graphic assets live in `assets/`, including the white transparent logo,
   wall textures, splatters, hero art, and section drips.
 
