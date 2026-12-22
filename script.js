@@ -24,8 +24,8 @@ bookingForm.addEventListener("submit", (event) => {
   if (!bookingForm.reportValidity()) return;
 
   const email = bookingForm.dataset.bookingEmail;
-  if (!email || email === "hello@example.com") {
-    feedback.textContent = "The studio needs to add its real booking email before requests can be sent.";
+  if (!email) {
+    feedback.textContent = "The studio booking email is not configured yet.";
     return;
   }
 

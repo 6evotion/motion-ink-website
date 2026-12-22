@@ -5,8 +5,7 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 
 ## Before launch
 
-- Replace the example booking email in `index.html` with the studio's real email.
-- Add the studio's city, artist bio, portfolio images, pricing guidance, and policies.
+- Add the artist bio, portfolio images, pricing guidance, and policies.
 - Replace social and livestream placeholders with the studio's real channels.
 - Get explicit, documented client consent before recording or livestreaming; keep
   private consultations and identifying details off camera.
