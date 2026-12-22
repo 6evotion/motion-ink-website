@@ -1,4 +1,11 @@
 @font-face {
+  font-family: "Hatch";
+  src: url("assets/fonts/hatch.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
   font-family: "Guns With Rosez";
   src: url("assets/fonts/guns-with-rosez.ttf") format("truetype");
   font-weight: 400;
@@ -78,9 +85,9 @@
   --accent: #e8895d;
   --accent-hot: #f0a27a;
   --serif: "Barlow", Arial, sans-serif;
-  --display: "Guns With Rosez", "Dead Secretary", sans-serif;
-  --tag: "Guns With Rosez", "Dead Secretary", sans-serif;
-  --spray: "Rubik Spray Paint", "Guns With Rosez", sans-serif;
+  --display: "Hatch", "Guns With Rosez", sans-serif;
+  --tag: "Hatch", "Guns With Rosez", sans-serif;
+  --spray: "Rubik Spray Paint", "Hatch", sans-serif;
   --sans: "Barlow", Arial, sans-serif;
 }
 
