@@ -5,7 +5,7 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 
 ## Visual system
 
-- Display type uses self-hosted **Acidic** for eroded, aggressive street-tag
+- Display type uses self-hosted **Dead Secretary** for tall, distressed
   headlines, navigation, and display accents. Body copy and form fields use
   **Barlow** for readability.
 - The page background is a layered urban wall: brick/plaster photography,
@@ -14,8 +14,10 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
   wall textures, splatters, hero art, and section drips.
 
 Barlow, Road Rage, Sedgwick Ave Display, and Rubik Spray Paint are licensed
-under the SIL Open Font License. Acidic is © 1995, 96 Surface Design Group/SDG;
-confirm embedding and commercial rights before launch.
+under the SIL Open Font License. Acidic is © 1995, 96 Surface Design Group/SDG.
+Dead Secretary is © Andrew Hart / Dirt2.com and the free file is personal-use
+only; commercial use and web embedding need a SickCapital license. Confirm
+rights before launch.
 
 ## Before launch
 
