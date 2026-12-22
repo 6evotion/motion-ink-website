@@ -5,7 +5,7 @@ CSS, and JavaScript and can be hosted on GitHub Pages or any static host.
 
 ## Visual system
 
-- Display type uses self-hosted **Hatch** for dry-brush headlines and display
+- Display type uses self-hosted **1 Punk** for distressed headlines and display
   accents. Navigation, body copy, and form fields use **Barlow** for
   readability.
 - The page background is a layered urban wall: brick/plaster photography,
@@ -20,7 +20,8 @@ only; commercial use and web embedding need a SickCapital license. Guns With
 Rosez is © Faptype / Ferry Ardana Putra, 2024, and the uploaded file is marked
 personal use only. Hatch is © Max Infeld / Xerographer Fonts, 2014; personal
 use is donationware and commercial use needs a license from the designer.
-Confirm rights before launch.
+1 Punk is © Triton Company / Gerzan Borge, 2011, and DaFont lists it as
+donationware. Confirm rights before launch.
 
 ## Before launch
 
