@@ -341,12 +341,22 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
 }
 .work-card-tall .work-photo { height: 382px; }
 .work-photo:hover { filter: saturate(1); }
-.photo-one { background-image: linear-gradient(0deg, rgba(17,17,15,.18), transparent), url("assets/work-botanical.svg"); transform: rotate(-.6deg); }
-.photo-two { background-image: linear-gradient(0deg, rgba(17,17,15,.18), transparent), url("assets/work-blackwork.svg"); transform: rotate(.8deg); }
-.photo-three { background-image: linear-gradient(0deg, rgba(17,17,15,.18), transparent), url("assets/work-orbit.svg"); transform: rotate(-.4deg); }
+.photo-one { background-image: linear-gradient(0deg, rgba(17,17,15,.18), transparent), url("assets/portfolio/piece-001.jpg"); transform: rotate(-.6deg); }
+.photo-two { background-image: linear-gradient(0deg, rgba(17,17,15,.18), transparent), url("assets/portfolio/piece-002.jpg"); transform: rotate(.8deg); }
+.photo-three { background-image: linear-gradient(0deg, rgba(17,17,15,.18), transparent), url("assets/portfolio/piece-003.jpg"); transform: rotate(-.4deg); }
 .work-meta { display: flex; justify-content: space-between; gap: 8px; padding-top: 14px; color: #d0cbc0; font-size: 11px; letter-spacing: .12em; }
 .work-meta span:last-child { color: var(--paper); font-family: var(--tag); font-size: 22px; letter-spacing: 0; }
 .gallery-note { margin: 26px 0 0; color: #c8c3b8; font-size: 12px; }
+.gallery-note .text-link { color: var(--accent-hot); }
+
+.portfolio-intro { padding-top: 90px; padding-bottom: 52px; }
+.portfolio-intro h1 { margin: 0; font-size: clamp(58px, 9vw, 118px); }
+.portfolio-intro > p:last-child { max-width: 520px; margin: 24px 0 0; color: #ddd8cc; font-size: 16px; line-height: 1.8; }
+.portfolio-gallery { padding: 0 10% 120px; }
+.portfolio-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.portfolio-card { min-width: 0; margin: 0; padding: 10px; background: rgba(13,12,11,.72); box-shadow: 5px 6px 0 rgba(0,0,0,.36); }
+.portfolio-card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #1a1916; }
+.portfolio-card figcaption { padding: 13px 2px 3px; color: #ddd8cc; font-family: var(--tag); font-size: 19px; }
 
 .manifesto {
   position: relative;
@@ -549,6 +559,8 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
   .booking { padding: 95px 7%; gap: 8%; }
   .site-footer { padding-right: 5%; padding-left: 5%; grid-template-columns: 1fr auto; }
   .site-footer > p { display: none; }
+  .portfolio-gallery { padding-right: 7%; padding-left: 7%; }
+  .portfolio-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 }
 @media (max-width: 650px) {
   .wall-splatters-a { background-size: 160% auto; background-position: 70% 20%; opacity: .46; }
@@ -579,6 +591,13 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 5.2vw, 72px); line-height: .9; }
   .work-meta { flex-direction: column; gap: 5px; font-size: 10px; }
   .work-meta span:last-child { font-size: 15px; }
   .gallery-note { font-size: 12px; line-height: 1.6; }
+  .portfolio-intro { padding-top: 68px; padding-bottom: 32px; }
+  .portfolio-intro h1 { font-size: clamp(54px, 17vw, 80px); }
+  .portfolio-intro > p:last-child { font-size: 14px; }
+  .portfolio-gallery { padding: 0 7% 75px; }
+  .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .portfolio-card { padding: 7px; }
+  .portfolio-card figcaption { font-size: 15px; }
   .manifesto { min-height: auto; padding: 65px 7%; grid-template-columns: 1fr; gap: 22px; }
   .manifesto-mark { position: absolute; right: 6%; opacity: .7; font-size: 92px; }
   .manifesto-copy { position: relative; z-index: 1; }

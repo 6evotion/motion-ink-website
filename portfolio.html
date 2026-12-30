@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11110f">
+    <meta name="description" content="Explore 129 original tattoo works from Motion Ink in Atlanta, Georgia.">
+    <title>Portfolio — Motion Ink Tattoo Studio</title>
+    <link rel="icon" type="image/png" href="assets/motion-ink-logo-white.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="wall-stage" aria-hidden="true">
+      <div class="wall-brick"></div>
+      <div class="wall-plaster"></div>
+      <div class="wall-splatters wall-splatters-a"></div>
+      <div class="wall-grain"></div>
+      <div class="wall-scrim"></div>
+    </div>
+    <svg class="svg-filters" aria-hidden="true" focusable="false">
+      <filter id="dry-brush" x="-8%" y="-18%" width="116%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="0.7" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html#top" aria-label="Motion Ink home">
+        <img class="wordmark-logo" src="assets/motion-ink-logo-white.png" alt="">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span class="sr-only">Open menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="index.html#work">Selected work</a>
+        <a href="portfolio.html" aria-current="page">Portfolio</a>
+        <a href="index.html#about">The studio</a>
+        <a href="index.html#sessions">Live sessions</a>
+        <a class="nav-cta" href="index.html#booking">Book a consult <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="portfolio-intro section">
+        <p class="eyebrow">MOTION INK · ATLANTA, GA</p>
+        <h1>Made to be <em>yours.</em></h1>
+        <p>Explore 129 original tattoo works from the Motion Ink portfolio. Every piece carries its own story; bring yours to the studio and let’s create what comes next.</p>
+      </section>
+      <section class="portfolio-gallery" aria-label="Tattoo portfolio">
+        <div class="portfolio-grid" data-portfolio-gallery></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="index.html#top" aria-label="Motion Ink home"><img class="wordmark-logo" src="assets/motion-ink-logo-white.png" alt=""></a>
+      <p>Made with intention. Worn with meaning.</p>
+      <div class="footer-links"><a href="index.html#work">Work</a><a href="portfolio.html">Portfolio</a><a href="index.html#sessions">Sessions</a><a href="index.html#booking">Contact</a><a href="#main">Back to top ↑</a></div>
+      <small>© <span id="year"></span> Motion Ink. Artist-owned, story-led.</small>
+    </footer>
+  </body>
+</html>

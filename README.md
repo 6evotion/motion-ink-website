@@ -21,7 +21,8 @@ rights before launch.
 
 ## Before launch
 
-- Add the artist bio, portfolio images, pricing guidance, and policies.
+- Add the artist bio, pricing guidance, and policies. The portfolio page displays
+  129 works extracted from the supplied Motion Ink portfolio.
 - The transparent white logo is used in the header, footer, and browser icon.
 - Replace social and livestream placeholders with the studio's real channels.
 - Get explicit, documented client consent before recording or livestreaming; keep
